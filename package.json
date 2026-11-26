@@ -1,0 +1,12 @@
+{
+  "name": "fiverr-freelancer-discovery-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local dashboard for searching Fiverr talent through Fiverr's official MCP integration.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
